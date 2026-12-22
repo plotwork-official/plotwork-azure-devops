@@ -2,6 +2,13 @@
 
 All notable changes to this extension are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and releases follow [semantic versioning](https://semver.org/spec/v2.0.0.html). Betas (`0.2.0-beta.3`) are published as the private preview extension under the Marketplace version `0.2.3`; stable versions as they are. The task's major version, `PlotworkDiagrams@1`, moves only with a change that breaks a pipeline; its minor and patch rise with every release.
 
+## [0.1.6-beta.2](https://github.com/plotwork-official/plotwork-app/compare/azure-devops-v0.1.6-beta.1...azure-devops-v0.1.6-beta.2) (2026-12-22)
+
+
+### Fixed
+
+* **azure-devops:** quote every file name the task hands to npx on Windows ([5bc5762](https://github.com/plotwork-official/plotwork-app/commit/5bc57628818a29a9d0ade67912fde85e06618a95))
+
 ## [0.1.6-beta.1](https://github.com/plotwork-official/plotwork-app/compare/azure-devops-v0.1.5...azure-devops-v0.1.6-beta.1) (2026-12-22)
 
 
